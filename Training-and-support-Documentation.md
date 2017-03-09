@@ -12,3 +12,6 @@ It's most probable that there is a typo or formatting issue.
 
 More interesting examples can be found at:
 http://newsrack.in/help/user-guide#examples
+
+Reference:
+https://docs.google.com/document/d/1QtK3C5P4s9ImV_T2J1XAfztIcfeUgbGcKHTJRNpn_qs/edit 
