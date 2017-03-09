@@ -71,4 +71,5 @@ Newsrack User guide: http://newsrack.in/help/user-guide
 Issue tracking: https://github.com/janastu/IIHS-TNUSSP-feed/milestone/2
 
 
-
+Reference:
+https://docs.google.com/a/servelots.com/document/d/1OUYh5V6SzyZZMYiZf4daDjTYPu6oFjLEdyAypNBwzwo/edit?usp=sharing
